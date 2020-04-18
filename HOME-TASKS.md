@@ -10,7 +10,8 @@
 ### ♦In simulink, display function is used to check the outputs obtained from various inputs.  
 
 # STATEFLOW OF SPRINT-1[MOTIONAL-UNIT]:
-![state flow](https://user-images.githubusercontent.com/60068575/79631741-ac992e00-8178-11ea-97dd-dfc87734cd56.png)
+
 
 # CHART OF SPRINT-1[MOTIONAL UNIT]:
+![chart](https://user-images.githubusercontent.com/60068575/79631825-026dd600-8179-11ea-8208-2d3a11e3553a.png)
 
